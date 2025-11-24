@@ -1,9 +1,8 @@
-### 👋 Hello, I’m Karley, a Data Engineer in London 
+### 👋 Hello, I’m Karley, a Senior Data Engineer in London 
 
-I have recently graduated with a Masters in Business Administration and currently working on a Masters in Business Analytics. 
-I have over 5 years experience working in international organizations. I am interested in collaborating on projects to build my portfolio! 
+I am an experienced Data Engineer working in a large tech company. I love tinkering and creating new and innovative projects for fun. I am always interested in collaborating on projects, so definitely feel free to reach out! 
 
-- 🌱 I’m currently learning R, Python, and SQL as well as dabbling in Javascript 
+- 🌱 Love learning new languages 
 - 🌈 Fun Fact: I have lived in China for over 6 years and have two rescue dogs-- Teddy and Mixy 🐾
 - 📫 Feel free to contact me at: kwebster77@gmail.com or connect on [Linkedin](https://www.linkedin.com/in/karleywebster/)
 
