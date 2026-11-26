@@ -1,6 +1,6 @@
-### 👋 Hello, I’m Karley, a Senior Data Engineer in London 
+### 👋 Hello, I’m Karley, a Head of Data Engineering in London 
 
-I am an experienced Data Engineer working in a large tech company. I love tinkering and creating new and innovative projects for fun. I am always interested in collaborating on projects, so definitely feel free to reach out! 
+I am an experienced Data Engineer working in a health tech company. I love tinkering and creating new and innovative projects for fun. I am always interested in collaborating on projects, so definitely feel free to reach out! 
 
 - 🌱 Love learning new languages 
 - 🌈 Fun Fact: I have lived in China for over 6 years and have two rescue dogs-- Teddy and Mixy 🐾
